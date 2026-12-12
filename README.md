@@ -5,7 +5,7 @@
 I build web applications end to end (React, Node.js, SQL Server) and write automated tests that keep them reliable. I'm currently looking for a **Software QA / Test Automation** or **Full Stack Development** internship.
 
 - 🦷 Building **[DentaFlow](https://github.com/MARIAM-AMTULLAH/DentaFlow)**, a full-stack clinic management system with role-based access
-- 🧪 Automating UI tests with **Playwright** and running them in **GitHub Actions** CI/CD
+- 🧪 Automating UI tests with **Playwright** and **Selenium + Pytest**, and running them in **GitHub Actions** CI/CD
 - 💼 Completed a Java Programming internship at **CodeAlpha** (2024)
 - 💻 Web development training at **Saylani Mass IT Training (SMIT)** and participant in **FemHack 2025**
 - 📍 Pakistan
@@ -18,6 +18,7 @@ I build web applications end to end (React, Node.js, SQL Server) and write autom
 |---|---|---|
 | **[DentaFlow](https://github.com/MARIAM-AMTULLAH/DentaFlow)**: dental clinic management system | Full-stack app with JWT login, role-based API permissions, installments, payment receipts, financial reports, audit logs, and advanced SQL (views, CTEs, window functions, stored procedure, trigger) | React · Node.js · Express · SQL Server |
 | **[SauceDemo Test Automation](https://github.com/MARIAM-AMTULLAH/saucedemo-playwright)** · [live report](https://mariam-amtullah.github.io/saucedemo-playwright/) | 15 end-to-end tests with the Page Object Model, a CI pipeline that publishes the HTML report only when every test passes, and a proven quality gate | Playwright · JavaScript · GitHub Actions |
+| **[OrangeHRM Test Automation](https://github.com/MARIAM-AMTULLAH/orangehrm-selenium-pytest)** | 70 UI tests across 6 HR modules (login, PIM, leave, recruitment, admin, dashboard), all passing, with the Page Object Model, fixtures, markers and screenshots on failure | Python · Selenium · Pytest |
 | **[CodeAlpha Java Projects](https://github.com/MARIAM-AMTULLAH/Code-Alpha)** | Hotel Management System (file-based reservations and payments) and Student Grade Tracker | Java |
 
 ---
@@ -40,6 +41,9 @@ I build web applications end to end (React, Node.js, SQL Server) and write autom
 
 **Testing & tools:** &nbsp;
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?logo=playwright&logoColor=white)
+![Selenium](https://img.shields.io/badge/Selenium-43B02A?logo=selenium&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?logo=pytest&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?logo=githubactions&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white)
 ![REST APIs](https://img.shields.io/badge/REST_APIs-6B7280)
