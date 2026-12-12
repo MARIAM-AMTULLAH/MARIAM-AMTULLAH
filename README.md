@@ -1,6 +1,6 @@
 ## Hi, I'm Mariam 👋
 
-**Software Engineering student · Full Stack Development · Software Testing & QA . Opens to Internships**
+**Software Engineering student · Full Stack Development · Software Testing & QA · Open to internships**
 
 I build web applications end to end (React, Node.js, SQL Server) and write automated tests that keep them reliable. I'm currently looking for a **Software QA / Test Automation** or **Full Stack Development** internship.
 
