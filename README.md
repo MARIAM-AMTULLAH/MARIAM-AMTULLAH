@@ -6,6 +6,7 @@ I build web applications end to end (React, Node.js, SQL Server) and write autom
 
 - 🦷 Building **[DentaFlow](https://github.com/MARIAM-AMTULLAH/DentaFlow)**, a full-stack clinic management system with role-based access
 - 🧪 Automating UI tests with **Playwright** and **Selenium + Pytest**, and running them in **GitHub Actions** CI/CD
+- 🎓 BS Software Engineering at **Salim Habib University**
 - 💼 Completed a Java Programming internship at **CodeAlpha** (2024)
 - 💻 Web development training at **Saylani Mass IT Training (SMIT)** and participant in **FemHack 2025**
 - 📍 Pakistan
@@ -54,4 +55,5 @@ I build web applications end to end (React, Node.js, SQL Server) and write autom
 
 ### 📫 Let's connect
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-mariam--amtullah.github.io-38BDF8?logo=googlechrome&logoColor=white)](https://mariam-amtullah.github.io/Personal-Portfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mariam--amtullah-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mariam-amtullah)
